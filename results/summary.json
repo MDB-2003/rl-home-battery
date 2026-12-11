@@ -1,0 +1,59 @@
+{
+  "base": {
+    "alpha": 0.1,
+    "gamma": 0.95,
+    "explore_frac": 0.6,
+    "eps_const": null,
+    "eps_min": 0.05,
+    "episodes": 20000,
+    "n_soc": 10,
+    "n_dem": 4,
+    "capacity": 5.0,
+    "w_peak": 0.5,
+    "w_violation": 0.2,
+    "relative": true
+  },
+  "tuned": {
+    "alpha": 0.5,
+    "gamma": 1.0,
+    "explore_frac": 0.9,
+    "eps_const": null,
+    "eps_min": 0.05,
+    "episodes": 20000,
+    "n_soc": 10,
+    "n_dem": 4,
+    "capacity": 5.0,
+    "w_peak": 0.5,
+    "w_violation": 0.2,
+    "relative": true
+  },
+  "chosen": {
+    "alpha": "\u03b1=0.5",
+    "gamma": "\u03b3=1.0",
+    "exploration": "decay over 90%",
+    "episodes": "50,000 ep",
+    "n_soc": "5 SOC bins",
+    "n_dem": "1 demand bins",
+    "reward": "strong peak (w_peak=2)"
+  },
+  "dqn": {
+    "gamma": 0.99,
+    "episodes": 3000,
+    "lr": 0.001,
+    "eps_decay": 0.998
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_days": {
+    "train": 362,
+    "val": 366,
+    "test_2009": 361,
+    "test_2010": 315
+  },
+  "runtime_seconds": 197.8
+}
